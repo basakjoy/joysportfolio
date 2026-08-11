@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #131313;
+    --foreground: #e2e2e2;
+    --primary: #ffdf81;
+    --primary-container: #e8c245;
+    --surface-container: #1f1f1f;
+    --surface-container-high: #2a2a2a;
+    --outline-variant: #4d4635;
+    --on-surface-variant: #d0c6af;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-work-sans), sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #131313;
+}
+::-webkit-scrollbar-thumb {
+  background: #ffdf81;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e8c245;
+}
+
+/* Blueprint Grid Background */
+.grid-bg {
+  background-size: 80px 80px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+}
+
+/* Vertical Hairlines */
+.vertical-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background-color: rgba(255, 255, 255, 0.08);
+  z-index: -1;
+}
+.line-left { left: 4rem; }
+.line-right { right: 4rem; }
+
+/* Reveal Animations */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Project Row Hover Effects */
+.project-row:hover {
+  background-color: #e8c245;
+  color: #131313 !important;
+}
+
+.project-row:hover .project-title,
+.project-row:hover .project-desc,
+.project-row:hover .project-tag {
+  color: #131313 !important;
+}
+
+.project-row:hover .project-image-hover {
+  opacity: 1 !important;
+  transform: scale(1) translateY(-50%) !important;
+}
+
+.project-image-hover {
+  opacity: 0;
+  transform: scale(0.95) translateY(-50%);
+  transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+/* Drawer & Modal Backdrops */
+.drawer-backdrop, .modal-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.drawer-backdrop.active, .modal-backdrop.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.drawer-content {
+  transform: translateX(100%);
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.drawer-content.active {
+  transform: translateX(0);
+}
+
+.modal-content {
+  transform: scale(0.95) translateY(20px);
+  opacity: 0;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+}
+
+.modal-backdrop.active .modal-content {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+}
+
+/* Toast */
+#toast-notification {
+  transform: translateY(100px);
+  opacity: 0;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+#toast-notification.show {
+  transform: translateY(0);
+  opacity: 1;
+}
