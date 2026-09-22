@@ -97,14 +97,14 @@ export default function NavDrawer({ isOpen, onClose }: NavDrawerProps) {
 
         <div className="border-t border-[#4d4635] pt-8 space-y-4">
           <a
-            href="/Joy_Basak_Resume v-4.pdf"
-            download="Joy_Basak_Resume v-4.pdf"
+            href="/Joy_Basak_Resume v-6.pdf"
+            download="Joy_Basak_Resume v-6.pdf"
             onClick={onClose}
             className="flex items-center justify-between w-full border border-[#4d4635] hover:border-[#ffdf81] px-5 py-3 group transition-all duration-300 hover:bg-[#ffdf81]/5"
           >
             <div>
               <span className="font-mono text-[11px] text-[#ffdf81] uppercase tracking-widest block">Download Resume</span>
-              <span className="font-sans text-xs text-[#d0c6af]">Joy_Basak_Resume v-4 .pdf</span>
+              <span className="font-sans text-xs text-[#d0c6af]">Joy_Basak_Resume v-6 .pdf</span>
             </div>
             <span className="material-symbols-outlined text-2xl text-[#4d4635] group-hover:text-[#ffdf81] group-hover:translate-y-0.5 transition-all duration-300">
               download
@@ -115,7 +115,7 @@ export default function NavDrawer({ isOpen, onClose }: NavDrawerProps) {
             DIRECT CONTACT
           </div>
           <p className="font-sans text-base text-[#e2e2e2]">
-            basakjoy24@gmail.com | +880 1799916361
+            basakjoy24@gmail.com | +880 1629095207
           </p>
           <div className="flex gap-4 pt-2 font-mono text-[11px] text-[#d0c6af] uppercase">
             <a
