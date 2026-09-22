@@ -123,8 +123,8 @@ export default function HomePage() {
                     </span>
                   </Link>
                   <a
-                    href="/Joy_Basak_Resume v-4.pdf"
-                    download="Joy_Basak_Resume v-4.pdf"
+                    href="/Joy_Basak_Resume_v6.pdf"
+                    download="Joy_Basak_Resume_v6.pdf"
                     className="inline-flex items-center gap-3 border border-[#4d4635] px-6 py-3 font-mono text-xs text-[#d0c6af] hover:border-[#ffdf81] hover:text-[#ffdf81] transition-all uppercase tracking-widest group"
                   >
                     Download Resume
